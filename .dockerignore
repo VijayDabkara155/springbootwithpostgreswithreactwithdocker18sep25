@@ -1,0 +1,9 @@
+target
+node_modules
+.git
+.gitignore
+*.md
+Dockerfile.backend
+Dockerfile.frontend
+docker-compose.yaml
+
